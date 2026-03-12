@@ -1,0 +1,165 @@
+{
+  "source": {
+    "url": "https://www.ashbyhq.com",
+    "scraped_at": "2026-03-12",
+    "notes": "Content extracted via text fetch; visual traits inferred from structural signals and public brand style."
+  },
+  "brand_analysis": {
+    "brand_positioning": "All-in-one recruiting platform with embedded AI across ATS, CRM, Scheduling, and Analytics",
+    "visual_mood": [
+      "modern",
+      "clean",
+      "enterprise-trust",
+      "product-forward"
+    ],
+    "color_palette_inferred": {
+      "primary": "#111827",
+      "secondary": "#2563EB",
+      "accent": "#06B6D4",
+      "neutral_background": "#FFFFFF",
+      "neutral_text": "#111827",
+      "neutral_muted": "#6B7280",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "confidence": "medium"
+    },
+    "typography_inferred": {
+      "display": "Contemporary geometric sans-serif (exact family not determinable from text scrape)",
+      "body": "Neutral sans-serif (likely modern web sans)",
+      "confidence": "low"
+    }
+  },
+  "layout_patterns": {
+    "global_pattern": "marketing site with hero, product module stack, social proof, segment cards, CTA band, dense footer",
+    "page_sections": [
+      "Hero with headline and primary CTA",
+      "Logo wall / customer trust strip",
+      "Product suite modules (Platform, ATS, Scheduling, CRM, Analytics)",
+      "AI value proposition section",
+      "Segmented offerings by company size",
+      "Customer testimonials",
+      "Why/Benefits section",
+      "Bottom CTA",
+      "Multi-column footer"
+    ],
+    "navigation_structure": {
+      "top_level": [
+        "Product",
+        "Resources",
+        "Company",
+        "Developers",
+        "Log in",
+        "Get in Touch"
+      ],
+      "footer_groups": {
+        "Product": [
+          "Startups",
+          "Growth",
+          "Enterprise",
+          "Analytics",
+          "Product Updates",
+          "Integrations",
+          "Customers",
+          "Pricing",
+          "Security"
+        ],
+        "Resources": [
+          "Migrating to Ashby",
+          "Compare pages",
+          "Support",
+          "Blog",
+          "Podcast",
+          "Trends Report",
+          "Policies",
+          "Status",
+          "Partners"
+        ],
+        "Company": [
+          "Our Story",
+          "Careers",
+          "Team"
+        ],
+        "Developers": [
+          "API",
+          "Vulnerability Disclosure"
+        ]
+      }
+    },
+    "cta_patterns": [
+      {
+        "label": "Get in Touch",
+        "intent": "demo/contact sales"
+      },
+      {
+        "label": "Learn more",
+        "intent": "drill down into feature/segment pages"
+      },
+      {
+        "label": "Log in",
+        "intent": "existing customer authentication"
+      }
+    ],
+    "content_hierarchy": [
+      "Value proposition",
+      "Core product capabilities",
+      "AI differentiator",
+      "Customer proof",
+      "Role/company-size fit",
+      "Conversion CTA"
+    ]
+  },
+  "recruiting_domain_model_inference": {
+    "entities": [
+      "Organizations",
+      "Users",
+      "Jobs",
+      "Candidates",
+      "Applications",
+      "PipelineStages",
+      "Interviews",
+      "Activities",
+      "Clients",
+      "Reports",
+      "Integrations"
+    ],
+    "pipeline_stages_inferred": [
+      "Sourced",
+      "Applied",
+      "Screen",
+      "Interview",
+      "Offer",
+      "Hired",
+      "Rejected"
+    ],
+    "functional_modules": [
+      "ATS core",
+      "CRM and sourcing",
+      "Interview scheduling",
+      "Analytics and reporting",
+      "AI assistive workflows"
+    ],
+    "relationships": [
+      "Organization has many users, jobs, candidates",
+      "Job has many applications and pipeline stages",
+      "Candidate can have many applications",
+      "Application moves through stage transitions",
+      "Activities attach to candidate and/or application"
+    ]
+  },
+  "neuralhire_direction": {
+    "structural_reference_use": [
+      "modular product architecture",
+      "clear conversion-oriented hierarchy",
+      "role/segment-aware messaging",
+      "analytics-first framing"
+    ],
+    "explicit_divergence": [
+      "Use darker, denser, editorial interface",
+      "Prioritize operational workspace over marketing-led whitespace",
+      "Adopt monospace data accents and sharp grid composition",
+      "Use electric teal primary and amber highlights on warm charcoal"
+    ],
+    "do_not_copy": "Do not clone Ashby visuals or content; use only structural inspiration."
+  }
+}

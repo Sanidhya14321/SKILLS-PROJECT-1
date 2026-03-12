@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "neuralhire": {
+      "command": "node",
+      "args": ["/path/to/mcp-server/dist/index.js"],
+      "env": {
+        "NEURALHIRE_API_URL": "http://localhost:8000/api/v1",
+        "NEURALHIRE_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}

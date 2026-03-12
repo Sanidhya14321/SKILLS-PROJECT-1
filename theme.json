@@ -1,0 +1,104 @@
+{
+  "project": "NeuralHire",
+  "brand": "NeuralHire",
+  "mood": "Sophisticated, editorial, dense, dark, operational",
+  "reference": {
+    "structural_source": "https://www.ashbyhq.com",
+    "visual_copying": false,
+    "notes": "Structure inspired by modular product sections; visual language intentionally darker and more technical."
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "body": "IBM Plex Mono",
+    "prose": "Inter",
+    "googleFontsImport": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+  },
+  "colors": {
+    "primary": {
+      "50": "#E6FFF7",
+      "100": "#CCFFEF",
+      "200": "#99FFDF",
+      "300": "#66FFCF",
+      "400": "#33FFBF",
+      "500": "#0FFFC1",
+      "600": "#00DCA5",
+      "700": "#00B386",
+      "800": "#008A68",
+      "900": "#00684D"
+    },
+    "secondary": {
+      "50": "#FFFAEB",
+      "100": "#FEF3C7",
+      "200": "#FDE68A",
+      "300": "#FCD34D",
+      "400": "#FBBF24",
+      "500": "#F59E0B",
+      "600": "#D97706",
+      "700": "#B45309",
+      "800": "#92400E",
+      "900": "#78350F"
+    },
+    "neutral": {
+      "50": "#F7F6F4",
+      "100": "#ECE9E4",
+      "200": "#DDD8D0",
+      "300": "#C5BFB5",
+      "400": "#A59F95",
+      "500": "#807A72",
+      "600": "#5F5A53",
+      "700": "#46423D",
+      "800": "#2F2C28",
+      "900": "#1D1B18"
+    },
+    "semantic": {
+      "success": "#22C55E",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#0FFFC1"
+    },
+    "surface": "#141414",
+    "background": "#0A0A0A",
+    "text": {
+      "onDark": "#F8F8F8",
+      "muted": "#9CA3AF",
+      "disabled": "#4B5563",
+      "onPrimary": "#03120D"
+    }
+  },
+  "spacing": {
+    "base": 4,
+    "scale": [0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24]
+  },
+  "radii": {
+    "none": "0px",
+    "sm": "2px",
+    "md": "4px",
+    "lg": "6px",
+    "xl": "6px",
+    "full": "9999px"
+  },
+  "shadows": {
+    "style": "hard, low-glow, inset-supported",
+    "tokens": [
+      "xs",
+      "sm",
+      "md",
+      "lg",
+      "xl",
+      "inner",
+      "none"
+    ]
+  },
+  "zIndex": {
+    "base": 0,
+    "dropdown": 10,
+    "sticky": 20,
+    "overlay": 30,
+    "modal": 40,
+    "toast": 50
+  },
+  "modes": {
+    "primary": "dark",
+    "lightModeAvailable": true
+  }
+}

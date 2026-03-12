@@ -1,0 +1,43 @@
+services:
+  backend:
+    image: ghcr.io/example/neuralhire-backend:latest
+    restart: unless-stopped
+    read_only: true
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 1g
+
+  worker:
+    image: ghcr.io/example/neuralhire-backend:latest
+    command: celery -A app.workers.tasks worker --loglevel=info
+    restart: unless-stopped
+    read_only: true
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512m
+
+  scheduler:
+    image: ghcr.io/example/neuralhire-backend:latest
+    command: celery -A app.workers.tasks beat --loglevel=info
+    restart: unless-stopped
+    read_only: true
+
+  frontend:
+    image: ghcr.io/example/neuralhire-frontend:latest
+    restart: unless-stopped
+
+  mcp-server:
+    image: ghcr.io/example/neuralhire-mcp:latest
+    restart: unless-stopped
+
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped

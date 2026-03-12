@@ -1,0 +1,12 @@
+{
+  "github.copilot.chat.agent.enabled": true,
+  "chat.agent.maxRequests": 50,
+  "github.copilot.chat.generateTests.codeLensTitle": "Generate Tests (Copilot)",
+  "github.copilot.chat.terminalChatLocation": "chatView",
+  "editor.inlineSuggest.enabled": true,
+  "github.copilot.enable": {
+    "*": true,
+    "markdown": true,
+    "yaml": true
+  }
+}
